@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a reproducible Morfx PHP wrapper bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for Composer wrapper bugs. Native AST behavior belongs in oxhq/morfx.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Include exact commands and relevant output.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Doctor output
+      description: Paste `vendor/bin/morfx wrapper:doctor` output.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: php
+    attributes:
+      label: PHP version
+      placeholder: "php -v"
+    validations:
+      required: true
+  - type: input
+    id: composer
+    attributes:
+      label: Composer version
+      placeholder: "composer --version"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+    validations:
+      required: true
+

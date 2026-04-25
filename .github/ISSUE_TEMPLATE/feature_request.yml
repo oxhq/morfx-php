@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a focused wrapper improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What PHP or Composer workflow pain does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the smallest useful change.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Composer install or vendor binary behavior
+        - Binary download, checksum, or cache behavior
+        - Documentation
+        - Laravel-specific behavior
+        - Native Morfx AST behavior
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Laravel-specific behavior and native AST behavior may belong in separate repositories.
+
